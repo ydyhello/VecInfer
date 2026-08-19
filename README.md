@@ -1,3 +1,5 @@
+
+
 <h2 align="center">VecInfer: Efficient LLM Inference with Low-Bit KV Cache via Outlier-Suppressed Vector Quantization</h2>
 
 ## Abstract
@@ -63,6 +65,7 @@ Main arguments explanation:
 - `-f`: Path to the model configuration file.
 - `-M_key` / `-M_value`: Each sub-vector has a length of `128 / M`.
 - `--nbits_key` / `--nbits_value`: Each codebook contains `2 ** nbits` sub-vectors.
+- `--merged_training`: Required flag; only merged training is supported.
 
 
 > [!TIP] 
